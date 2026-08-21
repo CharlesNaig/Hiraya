@@ -2,7 +2,7 @@
   "name": "Hiraya Records",
   "version": "1.0.0",
   "description": "Hiraya Records is a Discord bot that allows users to add songs to a karaoke queue, manage the queue, and play songs in voice channels.",
-  "main": "shard.js",
+  "main": "sharder.js",
   "scripts": {
     "start": "node --trace-warnings shard.js",
     "dev": "npx nodemon"
